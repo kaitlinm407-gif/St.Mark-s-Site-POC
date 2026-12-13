@@ -72,6 +72,17 @@
       "showAsBanner": true,
       "description": "Join us for our Christmas Day service on 12/25 at 9:00AM!",
       "showOnCurrentFamilies": false
+    },
+    {
+      "bannerSites": "both",
+      "colorTheme": "gold",
+      "timeLabel": "7:00PM",
+      "startDate": "2026-12-16",
+      "title": "Advent Service",
+      "tag": "Church",
+      "showAsBanner": false,
+      "description": "Join us for our midweek Advent services! The next one is this Wednesday, December 16th at 7:00PM.",
+      "showOnCurrentFamilies": false
     }
   ]
 }
