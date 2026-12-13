@@ -50,6 +50,17 @@
       "showAsBanner": true,
       "description": "Join us on Sunday, November 22, immediately following the 10:30am\nservice for a delicious meal and Silent Dessert Auction hosted by Ashley Weneck and Maggie Coon! All auction proceeds will directly support our Vacation Bible School next year. ",
       "showOnCurrentFamilies": false
+    },
+    {
+      "bannerSites": "church",
+      "colorTheme": "gold",
+      "timeLabel": "5:00PM & 7:00PM",
+      "startDate": "2026-12-24",
+      "title": "Christmas Eve Service",
+      "tag": "Church",
+      "showAsBanner": true,
+      "description": "Join us for our Christmas Eve services on 12/24 at 5:00 and 7:00PM!",
+      "showOnCurrentFamilies": false
     }
   ]
 }
