@@ -59,6 +59,7 @@
       "title": "Christmas Eve Service",
       "tag": "Church",
       "showAsBanner": true,
+      "image": "/images/christmas.webp",
       "description": "Join us for our Christmas Eve services on 12/24 at 5:00 and 7:00PM!",
       "showOnCurrentFamilies": false
     },
@@ -70,6 +71,7 @@
       "title": "Christmas Day Service",
       "tag": "Church",
       "showAsBanner": true,
+      "image": "/images/christmas.webp",
       "description": "Join us for our Christmas Day service on 12/25 at 9:00AM!",
       "showOnCurrentFamilies": false
     },
@@ -81,6 +83,7 @@
       "title": "Advent Service",
       "tag": "Church",
       "showAsBanner": false,
+      "image": "/images/christmas.webp",
       "description": "Join us for our midweek Advent services! The next one is this Wednesday, December 16th at 7:00PM.",
       "showOnCurrentFamilies": false
     }
