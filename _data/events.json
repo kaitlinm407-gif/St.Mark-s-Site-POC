@@ -61,6 +61,17 @@
       "showAsBanner": true,
       "description": "Join us for our Christmas Eve services on 12/24 at 5:00 and 7:00PM!",
       "showOnCurrentFamilies": false
+    },
+    {
+      "bannerSites": "church",
+      "colorTheme": "gold",
+      "timeLabel": "9:00AM",
+      "startDate": "2026-12-25",
+      "title": "Christmas Day Service",
+      "tag": "Church",
+      "showAsBanner": true,
+      "description": "Join us for our Christmas Day service on 12/25 at 9:00AM!",
+      "showOnCurrentFamilies": false
     }
   ]
 }
